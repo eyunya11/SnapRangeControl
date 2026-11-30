@@ -8,7 +8,7 @@ A Cities: Skylines II mod that limits how far **guide lines** of existing roads 
 
 ## Status
 
-Experimental. Not yet tested in-game. Please try it on a test save first.
+First release (0.1.0). Tested in-game on game version 1.6.4f1 with test saves. As this is an early version, please try it on a test save before using it in your main city, and report problems on [GitHub Issues](https://github.com/eyunya11/SnapRangeControl/issues).
 
 - Supported game version: **1.6.4f1** (other versions are untested)
 
@@ -83,7 +83,7 @@ MIT
 
 ### 状態
 
-試験版です。まだゲーム内での確認が済んでいません。テスト用のセーブで試してください。
+最初の公開版（0.1.0）です。ゲームバージョン 1.6.4f1 のテスト用セーブで、ゲーム内の動作を確認しています。初期の版なので、本番の街で使う前にテスト用のセーブで試してください。不具合は [GitHub Issues](https://github.com/eyunya11/SnapRangeControl/issues) で知らせてください。
 
 - 対応ゲームバージョン: **1.6.4f1**（ほかのバージョンは未確認）
 
